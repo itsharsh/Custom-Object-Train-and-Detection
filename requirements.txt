@@ -40,6 +40,6 @@ tensorflow-estimator==2.1.0
 tensorflow-gpu==2.12.0
 termcolor==1.1.0
 urllib3==2.8.0
-Werkzeug==2.2.3
+Werkzeug==3.1.9
 wrapt==1.12.1
 zipp==3.19.1
